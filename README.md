@@ -49,6 +49,7 @@ The global AI music and audio generation market is currently valued between **$4
 | **[Mubert](https://mubert.com)** | **$2.6M - $3.6M** Funding (~$1.6M ARR) | $21/mo ($11.69/mo billed annually for Creator) | Free forever (Ambassador Plan): 25 generated tracks/month (watermarked, personal use with attribution) | Generative streaming music engine and B2B API delivering adaptive, infinite soundscapes for games, live streams, and apps. |
 | **[AIVA](https://aiva.ai)** | **$1.5M - $2.5M** Funding (~$1M-$2.3M ARR) | €15/mo (~$16/mo; €11/mo billed annually) | Free forever: 3 downloads/month, max 3 min track length, MP3/MIDI only (non-commercial, AIVA owns copyright) | AI virtual composer specialized in classical, cinematic symphonies, and game tracks with full MIDI/sheet-music export. |
 | **[Loudly](https://loudly.com)** | Early-stage venture (<$2M est. funding / ARR) | $9.99/mo ($5.99/mo billed annually) | Free forever: 30-second generations and 1 song download/month for testing and personal evaluation | AI music creator combining text prompts, 100% royalty-free loop blends, stem export, and genre crossovers. |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | Bootstrapped, private (revenue undisclosed) | Pay per call from $5 prepaid credit, no subscription | **No free tier**; quotes work without an account | Marketplace API over 75 music and audio models from MiniMax, ElevenLabs and others, where sellers compete on price and every call is quoted first. |
 
 
 
